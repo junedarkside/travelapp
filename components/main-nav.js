@@ -4,7 +4,7 @@ import React from 'react';
 const MainNav = () => {
   const navLinks = [
     { href: '/', label: 'หน้าแรก' },
-    { href: '/blog', label: 'โปรแกรมทัวร์' },
+    { href: '/tours', label: 'โปรแกรมทัวร์' },
     { href: '/product', label: 'ทัวร์ต่างประเทศ' },
     { href: '/about', label: 'ทัวร์วันหยุด' },
     { href: '/about', label: 'ทัวร์โปรไฟไหม้' },

@@ -8,14 +8,14 @@ const Mainfooter = () => {
                 <section className='w-full lg:w-1/3 p-2 flex flex-col gap-2'>
                     <h2 className='text-orange-500 font-bold'>TravelApp</h2>
                     <p className="text-xs text-gray-500">
-                        TravelApp.com เว็บไซต์ที่รวมรวมโปรแกรมทัวร์ และแพ็กเกจทัวร์ครบ มากที่สุด ทั้งทัวร์ในประเทศและทัวร์ต่างประเทศ ง่ายๆ<br />
+                        <strong>FammyTravel.com</strong> เว็บไซต์ที่รวมรวมโปรแกรมทัวร์ และแพ็กเกจทัวร์ครบ มากที่สุด ทั้งทัวร์ในประเทศและทัวร์ต่างประเทศ ง่ายๆ<br />
                         บริษัท ทราเวลแอป จำกัด ใบอนุญาต เลขที่ 11/080080<br />
                         <br />
-                        101 กรุงเทพ 10110<br />
-                        02-101-1100<br />
-                        เบอร์ติดต่อฉุกเฉิน : 080-000-0008,<br />
+                        19/273 กรุงเทพ 10220<br />
+                        02-096-6495<br />
+                        เบอร์ติดต่อฉุกเฉิน : 099-456-6584,<br />
                         <br />
-                        contact@travelapp.com or travelapp@gmail.com
+                        contact@fammytravel.com or contact.fammytravel@gmail.com
                     </p>
                 </section>
 
